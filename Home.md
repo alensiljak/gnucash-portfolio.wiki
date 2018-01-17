@@ -1,3 +1,5 @@
 Welcome to the gnucash-portfolio wiki!
 
-- [Recursion](#16)
+Topics:
+
+- [Scheduled Transactions](https://github.com/MisterY/gnucash-portfolio/issues/3)
